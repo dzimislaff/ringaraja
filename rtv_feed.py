@@ -12,7 +12,7 @@ from email.utils import format_datetime
 API = "https://api.rtvslo.si/ava"
 CLIENT_ID = "82013fb3a531d5414f478747c1aca622"
 SHOW_ID = os.environ.get("SHOW_ID", "2737245")
-LIMIT = int(os.environ.get("LIMIT", "10"))  # Yoto takes at most 25
+LIMIT = int(os.environ.get("LIMIT", "25"))  # Yoto takes at most 25
 OUT = os.environ.get("OUT", "feed.xml")
 IMAGE = "https://img.rtvcdn.si/_up/ava/ava_misc/show_logos/RR__gen_slika.jpg"
 PAGE = f"https://365.rtvslo.si/podkasti/radijski-ringaraja/{SHOW_ID}"
