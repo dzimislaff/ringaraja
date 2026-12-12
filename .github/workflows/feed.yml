@@ -1,0 +1,28 @@
+name: feed
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 10,18 * * 6"   # Saturdays (UTC), after the show
+    - cron: "17 6 * * 0"       # Sunday catch-up
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p public && OUT=public/feed.xml python3 rtv_feed.py
+      - name: Commit feed when it changed
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add public/feed.xml
+          git diff --cached --quiet || { git commit -m "update feed"; git push; }
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
