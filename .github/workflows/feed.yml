@@ -14,7 +14,7 @@ jobs:
     environment:
       name: github-pages
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: mkdir -p public && OUT=public/feed.xml python3 rtv_feed.py
       - name: Commit feed when it changed
         run: |
