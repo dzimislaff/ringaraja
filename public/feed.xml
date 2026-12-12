@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Radijski ringaraja</title>
+    <link>https://365.rtvslo.si/podkasti/radijski-ringaraja/2737245</link>
+    <description>Otroška oddaja Radia Prvi (RTV SLO).</description>
+    <language>sl</language>
+    <itunes:image href="https://img.rtvcdn.si/_up/ava/ava_misc/show_logos/RR__gen_slika.jpg" />
+    <item>
+      <title>Zakaj pomaranče zadišijo</title>
+      <guid isPermaLink="false">rtvslo-175272031</guid>
+      <pubDate>Sat, 12 Dec 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/12/12/ZakajpoRA_SLO_MMC.PR1.20261212.6.0805_23185766.mp3" length="89765376" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Veseli december z mladimi poslušalci</title>
+      <guid isPermaLink="false">rtvslo-175270223</guid>
+      <pubDate>Sat, 05 Dec 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/12/05/VeselidRA_SLO_MMC.PR1.20261205.6.0805_23088856.mp3" length="106339584" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Na sprehodu med knjigami</title>
+      <guid isPermaLink="false">rtvslo-175268384</guid>
+      <pubDate>Sat, 28 Nov 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/11/28/NasprehRA_SLO_MMC.PR1.20261128.6.0805_22990235.mp3" length="96569856" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Na zajtrku s tretješolci z OŠ Tržišče</title>
+      <guid isPermaLink="false">rtvslo-175266623</guid>
+      <pubDate>Sat, 21 Nov 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/11/21/NazajtrRA_SLO_MMC.PR1.20261121.6.0805_22896864.mp3" length="101788416" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Od žgancev do testenin in okusnega jabolčnega zavitka</title>
+      <guid isPermaLink="false">rtvslo-175264806</guid>
+      <pubDate>Sat, 14 Nov 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/11/14/OdgancRA_SLO_MMC.PR1.20261114.6.0805_22798319.mp3" length="106057728" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>O gibanju, športu in navijaštvu z učenci z OŠ Medvode</title>
+      <guid isPermaLink="false">rtvslo-175262994</guid>
+      <pubDate>Sat, 07 Nov 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/11/07/OgibanjRA_SLO_MMC.PR1.20261107.6.0805_22700618.mp3" length="101170944" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Jesenske počitnice</title>
+      <guid isPermaLink="false">rtvslo-175261238</guid>
+      <pubDate>Sat, 31 Oct 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/10/31/JesenskeRA_SLO_MMC.PR1.20261031.6.0805_22606764.mp3" length="108077568" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Krompirjeve počitnice in čas z družino</title>
+      <guid isPermaLink="false">rtvslo-175259546</guid>
+      <pubDate>Sat, 24 Oct 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/10/24/KrompirjRA_SLO_MMC.PR1.20261024.6.0805_22512304.mp3" length="105145344" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Razigrani pozdravi iz Osilnice</title>
+      <guid isPermaLink="false">rtvslo-175257694</guid>
+      <pubDate>Sat, 17 Oct 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/10/17/RazigranRA_SLO_MMC.PR1.20261017.6.0805_22414701.mp3" length="101293056" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Šolarji z Iga nabirajo kostanj in gobe ter se obmetavajo z jesenskim listjem</title>
+      <guid isPermaLink="false">rtvslo-175255929</guid>
+      <pubDate>Sat, 10 Oct 2026 07:55:00 +0000</pubDate>
+      <enclosure url="https://progressive.rtvslo.si/ava_archive11/2026/10/10/olarjiRA_SLO_MMC.PR1.20261010.6.0805_22317432.mp3" length="107006208" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
